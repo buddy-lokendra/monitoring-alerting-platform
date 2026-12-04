@@ -1,0 +1,10 @@
+groups:
+  - name: server-alerts
+    rules:
+      - alert: HighCPU
+        expr: 100 - (avg by(instance)(rate(node_cpu_seconds_total{mode="idle"}[1m])) * 100) > 80
+        for: 2m
+        labels:
+          severity: critical
+        annotations:
+          summary: "CPU 80% se upar hai ({{ $labels.instance }})"

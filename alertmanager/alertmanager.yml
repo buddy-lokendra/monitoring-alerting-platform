@@ -1,0 +1,12 @@
+route:
+  receiver: email
+
+receivers:
+  - name: email
+    email_configs:
+      - to: "lokendrapandit22@gmail.com"
+        from: "lokendrapandit22@gmail.com"
+        smarthost: "smtp.gmail.com:587"
+        auth_username: "lokendrapandit22@gmail.com"
+        auth_password: "fnynxseeajiaqakf"
+        send_resolved: true

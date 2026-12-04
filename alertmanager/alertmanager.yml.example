@@ -8,5 +8,5 @@ receivers:
         from: "lokendrapandit22@gmail.com"
         smarthost: "smtp.gmail.com:587"
         auth_username: "lokendrapandit22@gmail.com"
-        auth_password: "fnynxseeajiaqakf"
+        auth_password: "YOUR_GMAIL_APP_PASSWORD"
         send_resolved: true
